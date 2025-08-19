@@ -1,5 +1,37 @@
 
+
 ---
+
+## ✅ Features
+
+- ⚙️ ASP.NET Core 8+ Web API (C#)
+- ⚛️ React (with TypeScript or JavaScript)
+- 🎯 API routing via controllers
+- 🧪 Hot reload for both frontend and backend
+- 🐳 Docker-ready (optional)
+- 🔐 HTTPS and environment-based configuration
+- 📦 Easy deployment via `dotnet publish`
+
+---
+
+## 🚀 Getting Started
+
+### 🔧 Prerequisites
+
+- [.NET 8 SDK](https://dotnet.microsoft.com/download)
+- [Node.js (v18+)](https://nodejs.org/)
+- (Optional) [Visual Studio 2022+](https://visualstudio.microsoft.com/) with ASP.NET & web workloads
+
+---
+
+## 🛠️ Development Setup
+
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/your-username/your-repo-name.git
+cd your-repo-name
+
 
 ## 📦 Want to Customize Further?
 
